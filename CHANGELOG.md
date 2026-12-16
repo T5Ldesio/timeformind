@@ -8,6 +8,11 @@ While the version is below 1.0.0, minor releases may include breaking changes.
 
 ## [Unreleased]
 
+### Changed
+
+- Left-clicking the tray icon no longer opens the control panel. Open it from the
+  tray menu ("Open panel…") or by clicking the floating countdown.
+
 ## [0.1.0] - 2026-12-16
 
 ### Added
