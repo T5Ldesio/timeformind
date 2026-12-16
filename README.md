@@ -2,7 +2,7 @@
 
 A minimal meditation timer that lives in the Linux system tray.
 
-![version](https://img.shields.io/badge/version-0.1.0-7fb8a4)
+[![release](https://img.shields.io/github/v/release/T5Ldesio/timeformind?color=7fb8a4)](https://github.com/T5Ldesio/timeformind/releases)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 ![platform](https://img.shields.io/badge/platform-Linux-lightgrey)
 
