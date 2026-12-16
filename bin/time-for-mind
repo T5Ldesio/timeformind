@@ -1,0 +1,5 @@
+#!/bin/sh
+# Launcher: uses Debian's system Python, which ships PyQt5 (python3-pyqt5).
+HERE="$(dirname "$(readlink -f "$0")")"
+export PYTHONPATH="$HERE/..${PYTHONPATH:+:$PYTHONPATH}"
+exec /usr/bin/python3 -m time_for_mind "$@"

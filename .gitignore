@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.opus
+*.mp3
+*.m4a
+*.webm

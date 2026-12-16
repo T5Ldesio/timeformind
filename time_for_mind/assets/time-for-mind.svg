@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="0 0 256 256">
+  <!-- Time for mind app icon: a brain with an hourglass in the middle. -->
+  <defs>
+    <g id="hemisphere">
+      <path d="M124 40 C112 22 84 20 74 38 C54 32 36 46 40 66 C20 72 14 96 28 110
+               C12 122 12 148 30 158 C20 176 30 198 50 200 C52 220 74 232 92 222
+               C104 236 124 230 124 214 Z"
+            fill="#f7f0dc" stroke="#7fae8c" stroke-width="9" stroke-linejoin="round"/>
+      <g fill="none" stroke="#7fae8c" stroke-width="8" stroke-linecap="round">
+        <path d="M74 38 C80 50 78 60 70 66"/>
+        <path d="M40 66 C54 68 62 78 60 90"/>
+        <path d="M28 110 C44 108 58 116 62 128"/>
+        <path d="M30 158 C44 154 56 158 62 168"/>
+        <path d="M50 200 C56 190 66 186 78 188"/>
+        <path d="M92 222 C88 212 88 204 92 196"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#hemisphere"/>
+  <use xlink:href="#hemisphere" transform="translate(256 0) scale(-1 1)"/>
+
+  <!-- hourglass -->
+  <path d="M100 74 L156 74 C156 108 138 118 134 128 C138 138 156 148 156 182
+           L100 182 C100 148 118 138 122 128 C118 118 100 108 100 74 Z"
+        fill="#fdfcf8" stroke="#5f8f6e" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M110 98 L146 98 C144 110 134 118 128 124 C122 118 112 110 110 98 Z" fill="#e3c48c"/>
+  <path d="M128 124 L128 156" stroke="#e3c48c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M106 177 C110 162 120 156 128 152 C136 156 146 162 150 177 Z" fill="#e3c48c"/>
+  <rect x="88" y="60" width="80" height="16" rx="7" fill="#7fae8c" stroke="#5f8f6e" stroke-width="4"/>
+  <rect x="88" y="180" width="80" height="16" rx="7" fill="#7fae8c" stroke="#5f8f6e" stroke-width="4"/>
+</svg>
