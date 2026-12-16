@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "time-for-mind"
+dynamic = ["version"]
+description = "A minimal meditation timer for the Linux system tray"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+# PyQt5 and numpy are expected from the distribution (python3-pyqt5, python3-numpy).
+dependencies = []
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: X11 Applications :: Qt",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+time-for-mind = "time_for_mind.app:main"
+
+[tool.setuptools]
+packages = ["time_for_mind"]
+
+[tool.setuptools.dynamic]
+version = { attr = "time_for_mind.__version__" }
