@@ -8,6 +8,8 @@ While the version is below 1.0.0, minor releases may include breaking changes.
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-16
+
 ### Changed
 
 - Left-clicking the tray icon no longer opens the control panel. Open it from the
