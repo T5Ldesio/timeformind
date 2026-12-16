@@ -140,9 +140,9 @@ class TimerApp:
         self.window.audio_warning.setVisible(bool(msg))
 
     def _on_tray_activated(self, reason) -> None:
-        if reason == QSystemTrayIcon.Trigger:
-            self.toggle_window()
-        elif reason == QSystemTrayIcon.MiddleClick and self.running:
+        # Left click (Trigger) intentionally does nothing; the panel is opened
+        # from the tray menu ("Open panel…") or by clicking the floating countdown.
+        if reason == QSystemTrayIcon.MiddleClick and self.running:
             self.toggle_pause()
 
     def toggle_window(self) -> None:
