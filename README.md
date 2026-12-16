@@ -65,10 +65,9 @@ disclaimer below before using it.
 
 | Action | Result |
 |---|---|
-| Left click on the tray icon | Open or close the control panel |
+| Right click on the tray icon | Quick menu: start 5/10/15/custom, pause, stop, open panel, options |
+| Middle click on the tray icon | Pause / resume |
 | Click on the floating countdown | Open or close the control panel (drag to move it) |
-| Right click | Quick menu: start 5/10/15/custom, pause, stop, options |
-| Middle click | Pause / resume |
 
 Command line:
 
