@@ -2,7 +2,7 @@
 
 A minimal meditation timer that lives in the Linux system tray.
 
-[![release](https://img.shields.io/github/v/release/T5Ldesio/timeformind?color=7fb8a4)](https://github.com/T5Ldesio/timeformind/releases)
+[![release](https://img.shields.io/github/v/release/leodesio/timeformind?color=7fb8a4)](https://github.com/leodesio/timeformind/releases)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 ![platform](https://img.shields.io/badge/platform-Linux-lightgrey)
 
@@ -38,7 +38,7 @@ sudo apt install python3-pyqt5 python3-numpy ffmpeg pulseaudio-utils
 ## Installation
 
 ```bash
-git clone https://github.com/T5Ldesio/timeformind.git time-for-mind
+git clone https://github.com/leodesio/timeformind.git time-for-mind
 cd time-for-mind
 ./install.sh
 ```
